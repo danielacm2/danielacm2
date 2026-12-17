@@ -5,11 +5,10 @@
 I'm a Systems Engineering student passionate about technology, software development, and Artificial Intelligence. I enjoy learning new technologies, solving problems, and exploring how software can create useful solutions.
 </p>
 
-
 - 🎓 Currently pursuing a degree in Systems Engineering.
 - 💻 Developing my programming skills and exploring software development.
--🐍 Learning and practicing Python, Java, and JavaScript.
--🤖 Interested in Artificial Intelligence and its applications.
+- 🐍 Learning and practicing Python, Java, and JavaScript.
+- 🤖 Interested in Artificial Intelligence and its applications.
 
 🌱 Always learning, improving, and taking on new challenges!
 
